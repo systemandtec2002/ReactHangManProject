@@ -10,12 +10,25 @@ function App() {
       />
 
 
-      <Button text="secondary" buttonType="button" styleType="secondary" 
+      <Button 
+      text="secondary" 
+      buttonType="button" 
+      styleType="secondary" 
       onClickHandler={() => console.log("secondary click")}
       />
 
-      <Button text="warning" buttonType="button" styleType="warning" 
+      <Button 
+      text="warning" 
+      buttonType="button" 
+      styleType="warning" 
       onClickHandler={() => console.log("warning click")}
+      />
+
+      <Button 
+      text="error" 
+      buttonType="button" 
+      styleType="error" 
+      onClickHandler={() => console.log("error click")}
       />
 
 
