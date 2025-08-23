@@ -1,10 +1,11 @@
 
-import TextInputForm from './components/TextInputForm/TextInputForm'
+
+import TextInputFormContainer from './components/TextInputForm/TextInputFormContainer';
 
 function App(){
   return (
     <div>
-      <TextInputForm onSubmit={(value) => console.log('value coming from the hidden form is',value)}/>
+      <TextInputFormContainer onSubmit={(value) => console.log('value coming from the hidden form is',value)}/>
     </div>
   );
 }

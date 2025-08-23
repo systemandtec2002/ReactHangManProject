@@ -1,5 +1,5 @@
 
-import getButtonStyling from "../getButtonStyleType";
+import getButtonStyling from "./getButtonStyleType";
 
 
 
