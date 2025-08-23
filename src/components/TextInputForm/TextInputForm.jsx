@@ -26,7 +26,7 @@ function TextInputForm({handleFormSubmit, handleTextInputChange,inputType,value,
         </div>
 
         <div>
-          <Button text="ok" type="submit" />
+          <Button text="ok" buttonType="submit" />
         </div>
       </form>
     </>

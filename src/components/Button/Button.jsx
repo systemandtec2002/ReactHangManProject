@@ -6,7 +6,7 @@ import getButtonStyling from "./getButtonStyleType";
 
 
 
-function Button({text, buttonType, styleType, onClickHandler}){
+function Button({text, buttonType="button", styleType, onClickHandler}){
  
 
    return (
